@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "applovin-parser"
+version = "0.1.0"
+description = "Standalone AppLovin MAX v1/v2 payload decryptor, static SDK key extractor, HAR scanner, and live mitmproxy addon."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+mitmproxy = ["mitmproxy>=10.0.0"]
+
+[project.scripts]
+applovin-parser = "applovin_parser.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
