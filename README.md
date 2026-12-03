@@ -1,4 +1,4 @@
-# `applovin-parser` — AppLovin MAX `v1` & `v2` Decryptor, SDK Key Extractor & Live `mitmproxy` Addon
+# AppLovin MAX `v1` & `v2` Decryptor, SDK Key Extractor & Live `mitmproxy` Addon
 
 A standalone, **zero-dependency** Python library, CLI, and live **`mitmproxy` / `mitmweb` / `mitmdump` addon** for inspecting, decrypting, and re-encoding AppLovin MAX SDK network payloads (`v1` and `v2`) across Android and iOS.
 
